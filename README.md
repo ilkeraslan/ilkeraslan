@@ -42,8 +42,4 @@ Each repository below holds the code and data behind one paper and reproduces it
 | Turbulent arbitrage in reinsurance: Regulating capital and the cycle (figure data) | [turbulent-arbitrage-reinsurance](https://github.com/ilkeraslan/turbulent-arbitrage-reinsurance) |
 | Price softening, structural discipline: The reinsurance underwriting cycle after alternative capital (evidence pack) | [price-softening-structural-discipline](https://github.com/ilkeraslan/price-softening-structural-discipline) |
 
-#### Tools
-
-[actuarial-skills](https://github.com/ilkeraslan/actuarial-skills): loss reserving for P&C triangles (chain ladder, Bornhuetter-Ferguson, Cape Cod, Mack standard errors), adapted for European practice.
-
 Working papers are on [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4975975) and on my [website](https://ilkeraslan.github.io).
